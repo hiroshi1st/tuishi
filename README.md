@@ -2,16 +2,9 @@
 
 A cross-platform **TUI multiplexer & application hub** built with Python and [Textual](https://textual.textualize.io/). Run multiple embedded terminal sessions, built-in Python/Textual tools, and portable OS-specific TUI applications side by side in Chrome-style tabs.
 
-<!--
-Add your screenshots inside the `screenshots/` folder and uncomment the lines below (or drag images directly into GitHub's README editor):
-
-![Tuishi Home](screenshots/home.png)
-![Tuishi Session & Settings](screenshots/session.png)
--->
-
 ## Screenshots
 
-> Add screenshots in [`screenshots/`](screenshots/) and link them here, e.g. `![Home Menu](screenshots/home.png)`.
+![Tuishi](screenshots/tuishi-github.png)
 
 ## Features
 
