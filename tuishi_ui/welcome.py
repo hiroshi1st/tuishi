@@ -1,4 +1,4 @@
-"""Minimalist animated WelcomeScreen matching furky-hiroshi-ai-agent."""
+"""Minimalist animated WelcomeScreen inspired by LittleFurky's TUI agent design."""
 
 from __future__ import annotations
 
