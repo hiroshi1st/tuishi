@@ -1,0 +1,18 @@
+# macOS Requirements for Tuishi TUI Platform
+# Install manually with: pip install -r macos-requirements.txt
+#
+# System packages recommended on macOS (Homebrew):
+# - brew install python unar   (for .rar app archive extraction if needed)
+# (POSIX PTY uses Python's built-in pty, termios, and fcntl modules)
+
+textual>=0.50
+rich>=13.0
+wcwidth>=0.2
+httpx>=0.24
+rarfile>=4.1
+
+# Built-in tuishi-apps/
+psutil>=5.9
+openai>=1.0
+ddgs>=6.0
+trafilatura>=1.6

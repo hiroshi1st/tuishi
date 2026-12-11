@@ -1,0 +1,15 @@
+{
+  "agent_name": "yapayzekaninadi",
+  "user_name": "seninadin",
+  "api": {
+    "base_url": "http://localhost:8080",
+    "api_key": "not-needed",
+    "model": "local",
+    "extra_body": {}
+  },
+  "services": {
+    "search_url": "",
+    "fetch_url": "",
+    "helper_url": ""
+  }
+}

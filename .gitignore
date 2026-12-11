@@ -1,0 +1,33 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Tuishi runtime caches, backups, and user settings
+.tuishi_cache/
+.tuishi_factory_defaults/
+tuishi_settings.json
+.env
+.env.*
+
+# External user-installed applications & per-app runtime/token/XDG state
+apps/*
+!apps/.gitkeep
+**/.config/
+**/.state/
+**/.data/
+**/.cache/
+**/.xdg/
+**/.deps/
+**/state/
+**/config.json
+!**/config.example.json
+
+# Personal AI agent memories / logs
+tuishi-apps/ai-agent/memory/*.md
+tuishi-apps/ai-agent/journal/
+*.log

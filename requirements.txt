@@ -1,0 +1,15 @@
+# Common cross-platform Python requirements for Tuishi.
+# Prefer your OS-specific file for platform notes & prerequisites:
+#   Windows: pip install -r windows-requirements.txt
+#   Linux:   pip install -r linux-requirements.txt
+#   macOS:   pip install -r macos-requirements.txt
+
+textual>=0.50
+rich>=13.0
+wcwidth>=0.2
+httpx>=0.24
+rarfile>=4.1
+psutil>=5.9
+openai>=1.0
+ddgs>=6.0
+trafilatura>=1.6

@@ -1,0 +1,5 @@
+openai>=1.0
+httpx>=0.24
+textual>=0.50
+ddgs>=6.0
+trafilatura>=1.6

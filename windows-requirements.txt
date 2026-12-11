@@ -1,0 +1,19 @@
+# Windows Requirements for Tuishi TUI Platform
+# Install manually with: pip install -r windows-requirements.txt
+#
+# System prerequisites on Windows:
+# - Python 3.11+ (with pip)
+# - Windows 10/11 (built-in ConPTY PseudoConsole; Windows Terminal recommended)
+# - Optional system tools: winget (for Scan auto-install), UnRAR or 7-Zip (for .rar app archives)
+
+textual>=0.50
+rich>=13.0
+wcwidth>=0.2
+httpx>=0.24
+rarfile>=4.1
+
+# Built-in tuishi-apps/
+psutil>=5.9
+openai>=1.0
+ddgs>=6.0
+trafilatura>=1.6

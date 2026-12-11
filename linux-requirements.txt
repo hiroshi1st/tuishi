@@ -1,0 +1,20 @@
+# Linux Requirements for Tuishi TUI Platform
+# Install manually with: pip install -r linux-requirements.txt
+#
+# System packages recommended on Linux (depending on distro):
+# - Debian/Ubuntu: sudo apt install python3 python3-pip python3-venv tar unrar
+# - Arch:          sudo pacman -S python python-pip tar unrar
+# - Fedora:        sudo dnf install python3 python3-pip tar unrar
+# (POSIX PTY uses Python's built-in pty, termios, and fcntl modules — no extra win32 libs needed)
+
+textual>=0.50
+rich>=13.0
+wcwidth>=0.2
+httpx>=0.24
+rarfile>=4.1
+
+# Built-in tuishi-apps/
+psutil>=5.9
+openai>=1.0
+ddgs>=6.0
+trafilatura>=1.6
